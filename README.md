@@ -34,8 +34,8 @@ I love combining **intelligent systems with practical software architecture** to
 
 <!--START_SECTION:languages-->
 ```
-TypeScript   █████████████████    86.36%
-JavaScript   ██                   9.07%
+TypeScript   █████████████████    86.37%
+JavaScript   ██                   9.06%
 Java                              2.13%
 Python                            1.68%
 C                                 0.63%
